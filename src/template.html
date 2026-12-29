@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Line inspection prototype</title>
+<meta name="claude:search" content="A clickable phone app prototype for powerline technicians. People open urgent jobs, answer checks, add findings, photos and notes, send messages, and try it with no signal. Light grey screens, white cards, blue buttons, red for emergencies. Also called a field inspection app or lineworker app mockup.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-weight: 200 800; font-display: swap; src: url("data:font/woff2;base64,{{FONT}}") format("woff2"); }
+{{CSS}}
+</style>
+</head>
+<body>
+<aside id="side" aria-label="Prototype controls"></aside>
+<div id="phone">
+  <div id="bar" aria-hidden="true"></div>
+  <header id="head"></header>
+  <div id="strip" role="status"></div>
+  <main id="main" tabindex="-1"></main>
+  <div id="act"></div>
+  <nav id="nav" aria-label="Main"></nav>
+  <div id="sheet"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script>
+{{DATA}}
+{{APP}}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.vercel
+public/
+node_modules/
+.env*
+.impeccable/review/
+.impeccable/mocks/
