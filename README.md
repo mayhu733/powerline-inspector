@@ -9,7 +9,7 @@ Open `index.html` in a browser. On a computer, controls beside the phone turn th
 
 ## Change it
 
-Edit the files in `src/`, then run `node build.mjs`. It joins them and the font into `index.html`. Vercel runs the same step on every push and serves only that page.
+Edit the files in `src/`, then run `node build.mjs`. It joins them and the font into `index.html`. To put changes online, run `vercel deploy --prod`. Vercel runs the same build and serves only that page.
 
 | File | What it holds |
 |---|---|
